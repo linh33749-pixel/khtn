@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ôn tập KHTN 6 cuối kì 1</title>
+<meta name="claude:search" content="Trò chơi trắc nghiệm ôn tập Khoa học tự nhiên lớp 6 cuối kì 1 bằng tiếng Việt, gồm câu chọn đáp án, đúng sai và gợi ý tự luận, có làm lại từ đầu.">
+<style>
+:root{color-scheme:light;box-sizing:border-box;--bg:#fbf5e9;--card:#fff;--ink:#2c2418;--acc:#9a4a1c;--line:#e2d3b8;--ok:#d5efd6;--no:#f8d7d3;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1712;--card:#27211a;--ink:#f1e8d8;--acc:#e59a62;--line:#453a2c;--ok:#1f4426;--no:#53251f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1712;--card:#27211a;--ink:#f1e8d8;--acc:#e59a62;--line:#453a2c;--ok:#1f4426;--no:#53251f}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:16px}
+h1{font-size:1.3rem;color:var(--acc);margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+button{display:block;width:100%;margin:8px 0;padding:12px;font:inherit;text-align:left;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;cursor:pointer}
+button.ok{background:var(--ok)}button.no{background:var(--no)}button:disabled{cursor:default;color:var(--ink)}
+.main{background:var(--acc);color:var(--card);border:0;text-align:center;font-weight:700}
+small{opacity:.75}details{margin-top:8px}p{white-space:pre-line}summary{cursor:pointer;color:var(--acc)}
+</style>
+</head>
+<body><main><h1>🔬 Ôn tập KHTN 6</h1><div id="app"></div></main>
+<script>
+const mc=[["Kính lúp đơn giản gồm:", "Một tấm kính lồi (dày ở giữa, mỏng ở mép)", "Một tấm kính lõm (mỏng ở giữa, dày ở mép)", "Một tấm kính một mặt phẳng, một mặt lõm", "Một tấm kính hai mặt phẳng đều nhau"], ["Kính lúp cầm tay thường dùng để quan sát:", "Gân của lá cây", "Các vi khuẩn gây bệnh", "Cấu trúc tế bào thực vật", "Các hành tinh trong Hệ Mặt Trời"], ["Hệ thống chiếu sáng của kính hiển vi gồm:", "Đèn, gương, màn chắn sáng", "Vật kính, thị kính", "Chân kính, thân kính, bàn kính, kẹp giữ mẫu", "Ốc to, ốc nhỏ"], ["Muốn nhìn rõ tế bào lá cây nên dùng:", "Kính hiển vi quang học", "Kính cận", "Kính lúp", "Kính thiên văn"], ["Để đo khối lượng ta dùng:", "Cân", "Đồng hồ", "Thước kẻ", "Nhiệt kế"], ["Đơn vị đo khối lượng chính thức của nước ta là:", "Kilôgam (kg)", "Gam (g)", "Tạ", "Tấn"], ["Cách đổi thời gian nào đúng?", "1 ngày = 24 giờ", "1 giây = 0,1 phút", "1 phút = 24 giây", "1 giờ = 600 giây"], ["Nhiệt độ của vật càng cao thì:", "Vật càng nóng", "Vật càng lạnh", "Vật càng nặng", "Vật càng nhẹ"], ["Dụng cụ nào dùng để đo thời gian?", "Đồng hồ bấm giây", "Cân điện tử", "Thước dây", "Nhiệt kế"], ["Nước đá đang tan ở bao nhiêu độ C?", "0℃", "10℃", "50℃", "100℃"], ["Vật thể nào là vật thể tự nhiên?", "Hòn đá", "Chiếc bàn gỗ", "Chai thủy tinh", "Chiếc cốc nhựa"], ["Chai nước lạnh lấy ra ngoài có giọt nước bám bên ngoài là do:", "Sự ngưng tụ", "Sự nóng chảy", "Sự đông đặc", "Sự bay hơi"], ["Oxygen chiếm khoảng bao nhiêu thể tích không khí?", "21%", "78%", "1%", "0,03%"], ["Đồng được dùng làm lõi dây điện vì:", "Dẫn điện tốt", "Dẫn nhiệt kém", "Không dẫn điện", "Trong suốt và dễ vỡ"], ["Tách dầu ăn khỏi hỗn hợp dầu ăn và nước bằng cách:", "Chiết", "Lọc", "Cô cạn", "Dùng nam châm"], ["Đâu là tính chất hóa học của chất?", "Khả năng cháy", "Tính tan trong nước", "Tính dẫn điện", "Tính dẫn nhiệt"], ["Quần áo ướt phơi nắng bị khô chủ yếu do:", "Sự bay hơi", "Sự ngưng tụ", "Sự đông đặc", "Sự nóng chảy"], ["Khí nào chiếm thể tích lớn nhất trong không khí?", "Nitrogen", "Oxygen", "Carbon dioxide", "Hydrogen"], ["Cao su được dùng làm lốp xe vì:", "Đàn hồi và chịu mài mòn tốt", "Cứng và dễ vỡ", "Dẫn điện, dẫn nhiệt tốt", "Dễ tan trong nước"], ["Tách muối ăn khỏi hỗn hợp muối và cát theo trình tự:", "Hòa tan trong nước, lọc, cô cạn", "Lọc, hòa tan, cô cạn", "Cô cạn, hòa tan, lọc", "Hòa tan, cô cạn, lọc"], ["Ở tế bào thực vật, bộ phận điều khiển mọi hoạt động sống là:", "Nhân", "Chất tế bào", "Vách tế bào", "Màng sinh chất"], ["Thành phần nào có ở tế bào thực vật mà không có ở tế bào động vật?", "Lục lạp", "Nhân tế bào", "Tế bào chất", "Màng tế bào"], ["Tế bào nào quan sát được bằng mắt thường?", "Tế bào trứng cá", "Tế bào da người", "Tế bào lá cây", "Tế bào vi khuẩn"], ["Cơ thể động vật lớn lên nhờ:", "Sự tăng số lượng và kích thước tế bào nhờ lớn lên và phân chia", "Sự lớn lên của một tế bào ban đầu", "Sự tăng số lượng tế bào do quá trình sinh sản", "Sự thay thế các tế bào già bằng tế bào mới"], ["... là nhóm tế bào giống nhau, cùng đảm nhiệm một chức năng.", "Mô", "Bào quan", "Hệ cơ quan", "Cơ thể"], ["Nhóm cơ quan phối hợp thực hiện một quá trình sống tạo nên:", "Hệ cơ quan", "Mô", "Tế bào", "Cơ thể"], ["Cơ quan chủ yếu hút nước và muối khoáng từ đất:", "Rễ", "Thân", "Lá", "Hoa"], ["Cây lúa – Oryza sativa. Cách xác định nào đúng?", "“Cây lúa” là tên địa phương; Oryza sativa là tên khoa học", "“Cây lúa” là tên khoa học; Oryza sativa là tên địa phương", "Cả hai là tên khoa học", "Cả hai là tên địa phương"], ["Cá quả, cá chuối và Channa striata. Nhận định nào đúng?", "Cá quả, cá chuối là tên địa phương; Channa striata là tên khoa học", "Cá quả, cá chuối là tên khoa học; Channa striata là tên địa phương", "Cả ba là tên khoa học", "Cả ba là tên địa phương"], ["Trình tự bậc phân loại từ nhỏ đến lớn:", "Loài → Chi → Họ → Bộ → Lớp → Ngành → Giới", "Chi → Loài → Họ → Bộ → Lớp → Ngành → Giới", "Loài → Họ → Chi → Bộ → Lớp → Ngành → Giới", "Giới → Ngành → Lớp → Bộ → Họ → Chi → Loài"], ["Thước chia đoạn 0–1 cm thành 10 khoảng đều. ĐCNN là bao nhiêu mm?", "1", "10", "0,1", "5"], ["Trong: dd muối; nước và dầu; dd đường; nước và cát; không khí sạch khô; bột mì và nước. Có mấy hỗn hợp đồng nhất?", "3", "2", "4", "5"], ["Trong: nước + cát; dd muối; nước + bột phấn; dd đường; nước + dầu; không khí sạch khô; nước + mạt sắt. Có mấy hỗn hợp không đồng nhất?", "4", "3", "5", "2"], ["Một tế bào mô phân sinh phân chia liên tiếp 4 lần tạo ra mấy tế bào con?", "16", "4", "8", "32"], ["Cơ thể đa bào có mấy cấp độ tổ chức sống?", "5", "3", "4", "6"]];
+const tf=[["Nguyên liệu, nhiên liệu, lương thực, thực phẩm (1)", ["Đá vôi là một nguyên liệu sản xuất xi măng.", 1], ["Than đá, xăng, khí gas đều là nhiên liệu thường dùng.", 1], ["Gạo, ngô, khoai là lương thực cung cấp chủ yếu chất đạm.", 0], ["Đun bếp gas cần chỉnh lửa phù hợp và khóa van sau khi dùng.", 1]], ["Nguyên liệu, nhiên liệu, lương thực, thực phẩm (2)", ["Quặng sắt là nguyên liệu sản xuất sắt.", 1], ["Xăng, dầu diesel là nhiên liệu lỏng ở điều kiện thường.", 1], ["Thịt, cá, trứng cung cấp chủ yếu chất bột đường.", 0], ["Nước đã sôi, muốn duy trì sôi thì nên giảm lửa phù hợp.", 1]], ["Tế bào nhân sơ và tế bào nhân thực", ["Tế bào nhân sơ chưa có nhân hoàn chỉnh.", 1], ["Các bào quan của tế bào nhân thực không có màng bao bọc.", 0], ["Tế bào nhân thực chưa có hệ thống nội màng.", 0], ["Tế bào nhân sơ cấu tạo đơn giản hơn tế bào nhân thực.", 1]], ["Cấu tạo và chức năng của tế bào", ["Tế bào động vật và thực vật đều có màng, chất tế bào và nhân.", 1], ["Màng tế bào kiểm soát trao đổi chất với môi trường.", 1], ["Lục lạp có ở tế bào động vật và thực hiện quang hợp.", 0], ["Tế bào nhân sơ có nhân hoàn chỉnh, có màng nhân.", 0]]];
+const essay=[["1. Hạt đậu nảy mầm và lớn lên", "a) Tế bào lớn lên rồi phân chia, làm tăng số lượng và kích thước tế bào nên cây lớn và có thêm bộ phận mới.\nb) Không. Số tế bào không tăng, kích thước mỗi tế bào chỉ tăng có giới hạn nên cây không sinh trưởng bình thường, không thay được tế bào già, hỏng.\nc) Dùng kính hiển vi; lục lạp thực hiện quang hợp."], ["2. Vết trầy da được phục hồi", "a) Tế bào xung quanh lớn lên và phân chia tạo tế bào mới thay tế bào bị tổn thương.\nb) Không, vì không có tế bào mới bù vào số tế bào đã mất.\nc) Vết nông mất ít tế bào, ít lớp da bị tổn thương nên cần tạo ít tế bào mới hơn."], ["3. Tim đập nhanh, thở nhanh sau khi chạy", "a) Tim và phổi.\nb) Tim co bóp đẩy máu đi khắp cơ thể. Phổi trao đổi khí: lấy oxygen, thải carbon dioxide.\nc) Cơ bắp cần nhiều năng lượng nên cần thêm oxygen, chất dinh dưỡng và thải nhiều carbon dioxide; tim và phổi phải tăng hoạt động."]];
+const mix=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+const app=document.getElementById('app');let qs,i,score;
+function el(tag,text,cls,parent=app){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;parent.append(e);return e}
+function start(){
+ qs=mix(mc).map(([q,a,...w])=>({q,o:mix([a,...w]),a}));
+ tf.forEach(([p,...items])=>items.forEach(([s,v])=>qs.push({p,q:s,o:['Đúng','Sai'],a:v?'Đúng':'Sai'})));
+ i=score=0;show()}
+function show(){
+ app.innerHTML='';scrollTo(0,0);
+ if(i===qs.length)return end();
+ const x=qs[i];el('small',`Câu ${i+1}/${qs.length} · Đúng ${score}`);
+ const c=el('div','','card');
+ if(x.p)el('p','📜 '+x.p,'',c);
+ el('b',x.q,'',c);
+ x.o.forEach(o=>{const b=el('button',o);b.onclick=()=>{
+  const bs=[...app.querySelectorAll('button')];
+  bs.forEach(k=>{k.disabled=true;if(k.textContent===x.a)k.className='ok'});
+  if(o===x.a)score++;else b.className='no';
+  el('button',i+1<qs.length?'Câu tiếp theo →':'Xem kết quả','main').onclick=()=>{i++;show()}}});
+ el('button','↺ Làm lại từ đầu').onclick=start}
+function end(){
+ el('div',`🎉 Em đúng ${score}/${qs.length} câu (${(score/qs.length*10).toFixed(1)} điểm)`,'card');
+ el('button','↺ Làm lại từ đầu','main').onclick=start;
+ el('h1','✍️ Ôn tự luận (gợi ý trả lời)');
+ essay.forEach(([q,a])=>{const c=el('div','','card');el('b',q,'',c);const d=el('details','','',c);el('summary','Xem gợi ý','',d);el('p',a,'',d)})}
+start();
+</script>
+</body>
+</html>
